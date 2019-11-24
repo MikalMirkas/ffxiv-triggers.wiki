@@ -14,9 +14,8 @@ Last updated: November 23, 2019
 * Double check that you have all prerequisites.
 * Download Paisley Park from https://github.com/LeonBlade/PaisleyPark/releases
 * Unblock and extract the archive wherever you want it, it does not install.
-* Open up FFXIV, then start PaisleyPark.exe
-* Import all of the presets from [resources\presets.txt]. Paisley Park is pretty rudimentary and you have to copy and paste every preset as shown below. You will have to remove and re-import every time this is updated :)
-Images here :smile:
+* Open up FFXIV, ACT, then start PaisleyPark.exe
+* In Triggernometry, add a remote trigger with this URL https://raw.githubusercontent.com/MikalMirkas/ffxiv-triggers/master/xml/Paisley%20Park.xml
 * Start up the Paisley Park webserver (see the end of this for help on that)
 * To test the presets, first /poke the atheryte in Summerford Farms, then /clap for it.
 ```
